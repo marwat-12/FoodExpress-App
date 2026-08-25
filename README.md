@@ -1,6 +1,6 @@
-# mad
+# Mobile Application
 
-semester
+semester project
 
 ## Getting Started
 
