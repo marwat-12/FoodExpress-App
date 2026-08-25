@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "148466754341",
+    "firebase_url": "https://device-streaming-e61a5181-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "device-streaming-e61a5181",
+    "storage_bucket": "device-streaming-e61a5181.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:148466754341:android:64c87ff0bda90e8d6e70cc",
+        "android_client_info": {
+          "package_name": "marwat.com.mad"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "148466754341-kh1jj0iug26da07scb6e0nhdrpf23a63.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBa9GKqmszKtEyMvtEKcRSSZNLJ1pv4rDQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "148466754341-kh1jj0iug26da07scb6e0nhdrpf23a63.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "148466754341-sf8k8ocpiifn69k55cdr9btjjog4cu9c.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "marwat.com.mad"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
