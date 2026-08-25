@@ -116,19 +116,6 @@ The main purpose of FoodExpress is to demonstrate the design and development of 
 
 The project focuses on providing an intuitive user interface and implementing common food ordering functionalities in a mobile application.
 
-## 🔮 Future Improvements
-
-The following features can be added in future versions:
-
-* 💳 Online payment integration
-* 📍 Real-time order tracking
-* 🏪 Restaurant management dashboard
-* 🚴 Delivery rider management
-* 🔔 Push notifications
-* 🔐 User authentication
-* ☁️ Firebase backend integration
-* 📋 Order history
-* 📍 Location-based restaurant discovery
 
 ## 👨‍💻 Author
 
