@@ -54,6 +54,20 @@ Real app screens from the project assignment:
 |---|---|---|---|
 | ![Cart](assets/screenshots/05-cart.png) | ![Checkout](assets/screenshots/06-checkout.png) | ![Order placed](assets/screenshots/07-order-placed.png) | ![My orders](assets/screenshots/08-my-orders.png) |
 
+| Onboarding | Location | Create Account | Search |
+|---|---|---|---|
+| ![Onboarding](assets/screenshots/09-onboarding.png) | ![Location](assets/screenshots/10-location.png) | ![Create account](assets/screenshots/11-create-account.png) | ![Search](assets/screenshots/12-search.png) |
+
+| Favorites | Payment Methods | My Addresses | Notifications |
+|---|---|---|---|
+| ![Favorites](assets/screenshots/13-favorites.png) | ![Payment methods](assets/screenshots/14-payment-methods.png) | ![My addresses](assets/screenshots/15-my-addresses.png) | ![Notifications](assets/screenshots/17-notifications.png) |
+
+### Admin Panel
+
+| Admin Dashboard |
+|---|
+| ![Admin dashboard](assets/screenshots/16-admin-dashboard.png) |
+
 ## 🛠️ Tech Stack
 
 | Layer | Technology |
@@ -112,7 +126,7 @@ For Chrome: `flutter run -d chrome`. For a web build: `flutter build web`.
 
 - `README.md` — this document
 - `assets/preview.gif` and `assets/preview.mp4` — real screenshot slideshow and video
-- `assets/screenshots/` — real app screenshots from the assignment (welcome, login, home, restaurant, cart, checkout, order placed, my orders)
+- `assets/screenshots/` — real app screenshots from the assignment (all customer screens plus the admin dashboard)
 
 ## 👨‍💻 Author
 
