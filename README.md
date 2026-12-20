@@ -13,6 +13,14 @@
 
 **[▶ Watch preview video](assets/preview.mp4)**
 
+## 🎬 Watch the App
+
+
+
+https://github.com/user-attachments/assets/2a114171-a1c3-4395-884e-3aa13a39c3a1
+
+
+
 </div>
 
 ---
