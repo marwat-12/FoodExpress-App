@@ -1,139 +1,123 @@
-# 🍔 FoodExpress – Food Delivery App
+<div align="center">
 
-FoodExpress is a **Flutter-based food delivery application** developed to provide users with a simple and convenient way to discover food, browse restaurants, view menus, add items to their cart, and place food orders.
+# 🍔 FoodExpress
 
-The application is developed using **Flutter and Dart** with a clean and user-friendly interface designed to provide a smooth food ordering experience.
+**A Flutter food delivery app with customer ordering, Firebase backend, and a full admin panel.**
 
-## 📱 Features
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Firestore](https://img.shields.io/badge/Cloud_Firestore-FFA000?style=for-the-badge&logo=firebase&logoColor=white)
 
-* 🔍 Search for food and restaurants
-* 🍕 Browse food categories
-* 🏪 View restaurants and their menus
-* 🛒 Add food items to cart
-* ➕ Increase or decrease item quantity
-* 💰 View cart and order total
-* ❤️ Manage favorite food items
-* 👤 User-friendly interface
-* 📦 Food ordering functionality
-* 📱 Responsive Flutter UI
+[![FoodExpress screen previews](assets/preview.gif)](assets/preview.mp4)
 
-## 🛠️ Technologies Used
+**[▶ Watch preview video](assets/preview.mp4)**
 
-* **Flutter**
-* **Dart**
-* **Material Design**
-* **Flutter Widgets**
-* **State Management**
-* **Android Studio / Visual Studio Code**
-* **Git & GitHub**
+</div>
+
+---
+
+## 📖 About
+
+FoodExpress is a complete food delivery application built with **Flutter and Dart** for a Mobile Application Development semester project. Customers browse food items by category, search, manage a cart, check out with local payment options, and track their orders. An **admin panel** inside the same app manages products, orders, payments, notifications, support and settings. **Firebase** provides authentication and the cloud database.
+
+> The preview images above are screen previews built from the app's actual Dart screens, labels and orange theme.
+
+## ✨ Features
+
+### Customer App
+- 🎬 Three-step splash/onboarding flow, then login and sign up
+- 🔐 Firebase Authentication, including Google Sign-In and Sign in with Apple packages
+- 🏠 Home screen with categories: All, Pizza, Biryani, Burger, Dessert, Drink, Fries
+- 🔍 Search food items, with spicy tags, sizes, flavors and delivery time per item
+- 🛒 Cart with quantity controls, bill details and delivery fee
+- 💳 Checkout with delivery address, delivery type (Express / Contactless), promo code
+- 💵 Payment methods: Cash on Delivery, EasyPaisa, JazzCash, Credit/Debit Card
+- 📦 My Orders, order success screen and notifications
+- ❤️ Favorites, saved addresses, edit profile, help and support
+
+### Admin Panel
+- 📊 Admin home dashboard
+- 🧾 Manage orders and payments
+- 🍕 Manage products (menu items stored in Firestore)
+- 🔔 Admin notifications, support requests and settings
+
+## 📱 Screen Previews
+
+| Welcome | Home | Cart |
+|---|---|---|
+| ![Welcome screen](assets/screenshots/01-welcome-screen.png) | ![Home screen](assets/screenshots/02-home-screen.png) | ![Cart screen](assets/screenshots/03-cart-screen.png) |
+
+| Checkout | Profile | Admin Panel |
+|---|---|---|
+| ![Checkout screen](assets/screenshots/04-checkout-screen.png) | ![Profile screen](assets/screenshots/05-profile-screen.png) | ![Admin panel](assets/screenshots/06-admin-panel.png) |
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|---|---|
+| Framework | Flutter (Dart SDK ^3.11) |
+| Backend | Firebase Core, Firebase Auth, Cloud Firestore, Firebase Realtime Database |
+| Sign-in | Google Sign-In, Sign in with Apple |
+| Device | Geolocator and Geocoding for location, Image Picker for photos |
+| Platforms | Android, iOS, Web, Windows, macOS, Linux folders included |
+| CI | GitHub Actions Dart workflow (`.github/workflows/dart.yml`) |
 
 ## 📂 Project Structure
 
 ```text
 FoodExpress-App/
-│
-├── android/
-├── ios/
-├── web/
 ├── lib/
-│   ├── main.dart
-│   └── ...
-│
-├── assets/
-├── test/
-├── pubspec.yaml
-└── README.md
+│   ├── main.dart                  App entry, Firebase init, splash flow
+│   ├── splash_screen_one.dart     Onboarding screens (one, two, three)
+│   ├── login_screen.dart          Login, sign up, forgot password
+│   ├── home_screen.dart           Categories, items, search entry
+│   ├── search_screen.dart         Food search
+│   ├── cart_screen.dart           Cart and bill details
+│   ├── checkout_screen.dart       Address, delivery type, payment
+│   ├── payment_methods_screen.dart
+│   ├── my_orders_screen.dart      Orders and order success
+│   ├── favorites_screen.dart
+│   ├── profile_screen.dart        Profile, addresses, edit profile
+│   ├── notifications_screen.dart
+│   ├── help_support_screen.dart
+│   ├── product_model.dart         Product model with sizes and flavors
+│   ├── services/                  App service and database manager
+│   └── admin/                     Admin home, orders, products,
+│                                  payments, notifications, support, settings
+├── android/  ios/  web/           Platform projects
+├── assets/                        Preview GIF, video and screen previews
+├── firebase.json                  Firebase configuration
+└── pubspec.yaml                   Dependencies
 ```
 
-## 🚀 Getting Started
+## 🚀 How to Run
 
-### Prerequisites
-
-Before running the project, make sure you have the following installed:
-
-* Flutter SDK
-* Dart SDK
-* Android Studio or Visual Studio Code
-* Git
-
-Check your Flutter installation with:
-
-```bash
-flutter doctor
-```
-
-## 📥 Installation
-
-### 1. Clone the Repository
+Prerequisites: Flutter SDK, Android Studio or VS Code, and a Firebase project.
 
 ```bash
 git clone https://github.com/marwat-12/FoodExpress-App.git
-```
-
-### 2. Navigate to the Project
-
-```bash
 cd FoodExpress-App
-```
-
-### 3. Install Dependencies
-
-```bash
 flutter pub get
-```
-
-## ▶️ Run the Application
-
-To run the application on a connected Android device or emulator:
-
-```bash
 flutter run
 ```
 
-To run the application on Chrome:
+For Chrome: `flutter run -d chrome`. For a web build: `flutter build web`.
 
-```bash
-flutter run -d chrome
-```
+> Note: the app initializes Firebase on startup (`lib/firebase_options.dart` and `android/app/google-services.json`). To run it with your own backend, create a Firebase project, enable Authentication and Cloud Firestore, and replace those configuration files with your own.
 
-## 🌐 Flutter Web
+## 📄 Documents Included
 
-FoodExpress can also be built for web using Flutter:
-
-```bash
-flutter build web
-```
-
-The generated web files will be available in:
-
-```text
-build/web/
-```
-
-## 🎯 Project Purpose
-
-The main purpose of FoodExpress is to demonstrate the design and development of a modern food delivery application using Flutter.
-
-The project focuses on providing an intuitive user interface and implementing common food ordering functionalities in a mobile application.
-
+- `README.md` — this document
+- `assets/preview.gif` and `assets/preview.mp4` — screen preview slideshow and video
+- `assets/screenshots/` — welcome, home, cart, checkout, profile and admin previews
 
 ## 👨‍💻 Author
 
-**Marwat**
+**Mudassir Ghazi** — BS Software Engineering student, Islamabad, Pakistan
 
-GitHub:
-https://github.com/marwat-12
-
-## 🔗 Repository
-
-**FoodExpress-App**
-
-https://github.com/marwat-12/FoodExpress-App
-
-## 📄 License
-
-This project is developed for **educational and academic project purposes**.
+GitHub: [github.com/marwat-12](https://github.com/marwat-12)
 
 ---
 
-⭐ If you find this project useful, consider giving the repository a star on GitHub!
+⭐ If you find this project useful, consider giving the repository a star!
