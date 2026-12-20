@@ -9,7 +9,7 @@
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Firestore](https://img.shields.io/badge/Cloud_Firestore-FFA000?style=for-the-badge&logo=firebase&logoColor=white)
 
-[![FoodExpress screen previews](assets/preview.gif)](assets/preview.mp4)
+[![FoodExpress real app screenshots](assets/preview.gif)](assets/preview.mp4)
 
 **[▶ Watch preview video](assets/preview.mp4)**
 
@@ -21,7 +21,7 @@
 
 FoodExpress is a complete food delivery application built with **Flutter and Dart** for a Mobile Application Development semester project. Customers browse food items by category, search, manage a cart, check out with local payment options, and track their orders. An **admin panel** inside the same app manages products, orders, payments, notifications, support and settings. **Firebase** provides authentication and the cloud database.
 
-> The preview images above are screen previews built from the app's actual Dart screens, labels and orange theme.
+> The screenshots in this README are real screens of the app, taken from the project assignment documents.
 
 ## ✨ Features
 
@@ -42,15 +42,17 @@ FoodExpress is a complete food delivery application built with **Flutter and Dar
 - 🍕 Manage products (menu items stored in Firestore)
 - 🔔 Admin notifications, support requests and settings
 
-## 📱 Screen Previews
+## 📱 Screenshots
 
-| Welcome | Home | Cart |
-|---|---|---|
-| ![Welcome screen](assets/screenshots/01-welcome-screen.png) | ![Home screen](assets/screenshots/02-home-screen.png) | ![Cart screen](assets/screenshots/03-cart-screen.png) |
+Real app screens from the project assignment:
 
-| Checkout | Profile | Admin Panel |
-|---|---|---|
-| ![Checkout screen](assets/screenshots/04-checkout-screen.png) | ![Profile screen](assets/screenshots/05-profile-screen.png) | ![Admin panel](assets/screenshots/06-admin-panel.png) |
+| Welcome | Login | Home | Restaurant |
+|---|---|---|---|
+| ![Welcome](assets/screenshots/01-welcome.png) | ![Login](assets/screenshots/02-login.png) | ![Home](assets/screenshots/03-home.png) | ![Restaurant](assets/screenshots/04-restaurant.png) |
+
+| Cart | Checkout | Order Placed | My Orders |
+|---|---|---|---|
+| ![Cart](assets/screenshots/05-cart.png) | ![Checkout](assets/screenshots/06-checkout.png) | ![Order placed](assets/screenshots/07-order-placed.png) | ![My orders](assets/screenshots/08-my-orders.png) |
 
 ## 🛠️ Tech Stack
 
@@ -86,7 +88,7 @@ FoodExpress-App/
 │   └── admin/                     Admin home, orders, products,
 │                                  payments, notifications, support, settings
 ├── android/  ios/  web/           Platform projects
-├── assets/                        Preview GIF, video and screen previews
+├── assets/                        Preview GIF, video and real screenshots
 ├── firebase.json                  Firebase configuration
 └── pubspec.yaml                   Dependencies
 ```
@@ -109,8 +111,8 @@ For Chrome: `flutter run -d chrome`. For a web build: `flutter build web`.
 ## 📄 Documents Included
 
 - `README.md` — this document
-- `assets/preview.gif` and `assets/preview.mp4` — screen preview slideshow and video
-- `assets/screenshots/` — welcome, home, cart, checkout, profile and admin previews
+- `assets/preview.gif` and `assets/preview.mp4` — real screenshot slideshow and video
+- `assets/screenshots/` — real app screenshots from the assignment (welcome, login, home, restaurant, cart, checkout, order placed, my orders)
 
 ## 👨‍💻 Author
 
